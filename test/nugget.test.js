@@ -34,9 +34,9 @@ describe('Nugget', function () {
 
     it('truncates long body text when no heading is present', function () {
       const attributes = { _key: '123', fspath: 'path/to/file' }
-      const body = '# this is a very long body that should be trimmed'
+      const body = '# this is a very long body that should be trimmed -- but it needs to be over 100 characters now -- and we are not even there yet'
       const nugget = new Nugget(attributes, body)
-      expect(nugget.getLabel()).to.equal('this is a very long body ')
+      expect(nugget.getLabel()).to.equal('this is a very long body that should be trimmed -- but it needs to be over 100 characters now -- and')
     })
   })
 
