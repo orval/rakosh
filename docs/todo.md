@@ -15,3 +15,4 @@ order: 5
 * finalize initial docs
 * "tags" for search (plus author)
 * dark mode
+* strikethrough text doesn't render properly in Gatsby
